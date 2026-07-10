@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  min-height: 100vh;
+}
+
+.form-container {
+  width: 550px;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 30px;
+  font-weight: 500;
+}
+
+.text-form {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #999;
+  outline: none;
+  padding: 15px 0;
+  font-size: 20px;
+  margin-bottom: 15px;
+  background: transparent;
+}
+
+.text-form:focus {
+  border-bottom: 2px solid white;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  display: block;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+#message {
+  color: green;
+  font-size: 18px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+input[type="date"] {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #999;
+  padding: 15px 0;
+  font-size: 20px;
+  outline: none;
+  color: white;
+  background: transparent;
+}
+
+.radio-group {
+  margin-right: 25px;
+  margin-left: 5px;
+}
+
+.radio-group label {
+  margin-left: 20px;
+  font-size: 18px;
+}
+
+.check-group {
+  margin: 25px 0;
+  font-size: 17px;
+}
+
+.submit-btn {
+  background: white;
+  color: black;
+  border: none;
+  padding: 15px 55px;
+  font-size: 20px;
+  cursor: pointer;
+  margin-top: 15px;
+}

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="form-container">
+      <h1>Signup</h1>
+      <form class="sub-form" id="signupForm" novalidate>
+        <div>
+          <input
+            type="Text"
+            class="text-form"
+            placeholder="Full Name"
+            id="fullname"
+            required
+          />
+          <small class="error" id="fullnameError"></small>
+        </div>
+
+        <div>
+          <input
+            type="email"
+            class="text-form"
+            placeholder="Email"
+            id="email"
+            required
+          />
+          <small class="error" id="emailError"></small>
+        </div>
+
+        <div>
+          <input
+            type="Password"
+            placeholder="Password"
+            class="text-form"
+            id="password"
+            required
+          />
+          <small class="error" id="passwordError"></small>
+        </div>
+        <div>
+          <input
+            type="password"
+            placeholder="Confrim Password"
+            class="text-form"
+            id="confirmPassword"
+            required
+          />
+          <small class="error" id="confirmError"></small>
+        </div>
+        <div>
+          <input
+            type="date"
+            placeholder="dd-----yyyy"
+            class="text-form"
+            id="date"
+            required
+          />
+        </div>
+        <div class="radio-group">
+          <input type="radio" id="student" name="role" required />
+
+          <label for="student">Student</label>
+
+          <input type="radio" id="employee" name="role" />
+
+          <label for="employee">Employee</label>
+        </div>
+
+        <div class="check-group">
+          <input type="checkbox" id="terms" required />
+
+          <label for="terms"> I agree to all the Terms and Conditions </label>
+        </div>
+        <p id="message"></p>
+        <button type="submit" class="submit-btn">Signup</button>
+      </form>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
